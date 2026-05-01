@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and generated artifacts
+data/raw/
+data/processed/
+data/Planetoid/
+data/TU/
+*.pt
+*.pth
+*.ckpt
+models/*.pt
+models/*.pth
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

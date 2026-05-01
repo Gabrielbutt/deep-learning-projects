@@ -1,0 +1,11 @@
+numpy
+scipy
+matplotlib
+tqdm
+jupyter
+ipykernel
+torch
+torchvision
+torchaudio
+torch-geometric
+torch-scatter
